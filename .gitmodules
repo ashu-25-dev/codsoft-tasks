@@ -1,0 +1,9 @@
+[submodule "codsoft-alarm"]
+	path = codsoft-alarm
+	url = https://github.com/ashu-25-dev/codsoft-alarm.git
+[submodule "codsoft-taskmaster"]
+	path = codsoft-taskmaster
+	url = https://github.com/ashu-25-dev/codsoft-taskmaster.git
+[submodule "codsoft-Quiz-App"]
+	path = codsoft-Quiz-App
+	url = https://github.com/ashu-25-dev/codsoft-Quiz-App.git
